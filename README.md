@@ -1,5 +1,4 @@
-<<<<<<< HEAD
-# TicketSense
+
 
 An LLM order desk for Kartly, a made-up Indian online shop. It reads a customer's message, works out what they want,
 looks up the order with tools, and checks every reply against the order records before sending it. Anything it cannot
@@ -85,5 +84,3 @@ and are never sent to the model.
 | `orders.json` | The mock orders |
 | `pyproject.toml`, `uv.lock` | Dependencies, and the ruff and ty settings |
 =======
-# ticketsense
->>>>>>> 1ce44c5f68fe5babc29d3693b371d2af7ab086e0
