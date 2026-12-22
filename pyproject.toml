@@ -1,0 +1,41 @@
+[project]
+name = "ticketsense"
+version = "0.1.0"
+requires-python = ">=3.15.3"
+dependencies = [
+    "datasets>=5.2.0",
+    "fastapi[standard]>=0.168.3",
+    "httpx>=0.29.0",
+    "openai>=3.74.1",
+    "pydantic>=2.14.4",
+    "streamlit>=1.68.0",
+]
+
+[tool.uv]
+python-preference = "only-managed"
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+ignore = ["BLE001"] # any failure must end in the human queue, so broad excepts are deliberate
+
+[tool.ruff.lint.per-file-ignores]
+"*.ipynb" = ["F401", "I001", "RUF100"] # course-provided cells
+
+[tool.ruff.format]
+exclude = ["*.ipynb"]
+
+[[tool.ty.overrides]]
+include = ["*.ipynb"]
+
+[tool.ty.overrides.rules]
+import-not-found = "ignore" # google.colab
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "nbclient>=0.11.0",
+    "ruff>=0.17.8",
+    "ty>=1.5.0",
+]

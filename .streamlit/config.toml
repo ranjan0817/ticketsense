@@ -1,0 +1,21 @@
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#0B6E4F"
+backgroundColor = "#FBFAF6"
+secondaryBackgroundColor = "#F0EDE4"
+textColor = "#1E2A28"
+borderColor = "#DDD8CB"
+dataframeHeaderBackgroundColor = "#F0EDE4"
+font = "Figtree:https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap"
+headingFont = "Bricolage Grotesque:https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&display=swap"
+headingFontSizes = ["1.9rem", "1.3rem", "1.1rem"]
+baseFontSize = 16
+baseRadius = "0.5rem"
+paddingTop = "2.5rem"
+paddingBottom = "1.5rem"
